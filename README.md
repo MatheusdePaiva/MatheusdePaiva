@@ -1,8 +1,10 @@
+
 <div align="center">
 
-## DevOps & Cloud Engineer
+## Software Engineer
 
-<samp>I make shipping to production routine and failures rare.<br>I build the services myself, so the infrastructure I design fits how they actually run.</samp>
+<samp>I build backend systems and the infrastructure behind them.<br>
+From application architecture to production deployments, I care about how software is built, shipped, and operated.</samp>
 
 </div>
 
@@ -12,29 +14,31 @@
 <tr>
 <td width="50%" valign="top">
 
-### `Infra & operations`
+### `Backend engineering`
 
 ```yaml
-cloud:       GCP · Cloud Run · Cloud SQL · GCS
-ci_cd:       GitHub Actions · SAST gating
-containers:  Docker Compose · multi-service on Linux
-edge:        Nginx · TLS · HSTS · CSP · rate-limit
-observ:      Sentry · Uptime Kuma · alerting
+languages:   Python · TypeScript · JavaScript
+frameworks:  FastAPI · Django · DRF
+apis:        REST · WebSockets
 data:        PostgreSQL · Redis · MongoDB
+orm:         SQLAlchemy · Alembic
+async:       AsyncIO · Celery
+security:    JWT · RBAC · AES-256-GCM
 ```
 
 </td>
 <td width="50%" valign="top">
 
-### `Backend`
+### `Cloud & platform`
 
 ```yaml
-apis:        FastAPI · Django · async ASGI
-realtime:    WebSocket · Redis Pub/Sub
-orm:         async SQLAlchemy · Alembic
-queues:      Celery · Redis
-authz:       JWT · RBAC · AES-256-GCM
-frontend:    React · TypeScript · Vite
+cloud:         GCP · Cloud Run · Cloud SQL · GCS
+iac:           Terraform
+ci_cd:         GitHub Actions · Google Cloud Build
+containers:    Docker · Docker Compose
+systems:       Linux · Nginx
+observability: Sentry · Uptime Kuma
+messaging:     Redis Pub/Sub · Google Pub/Sub
 ```
 
 </td>
@@ -43,14 +47,12 @@ frontend:    React · TypeScript · Vite
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=gcp,docker,githubactions,nginx,linux,python,fastapi,django,postgres,redis,mongodb,react,ts&perline=13" />
+<img src="https://skillicons.dev/icons?i=gcp,terraform,docker,githubactions,nginx,linux,python,fastapi,django,postgres,redis,mongodb,react,ts&perline=14" />
 
 <br><br>
 
-### Going deep next
+### Engineering interests
 
-<sub>Taking my production experience into infrastructure-as-code and orchestration — building it hands-on, not from tutorials.</sub>
-
-<img src="https://skillicons.dev/icons?i=kubernetes,terraform,aws,go&perline=4" />
+<sub>Distributed systems · Cloud architecture · Infrastructure automation · Platform engineering · System reliability</sub>
 
 </div>
